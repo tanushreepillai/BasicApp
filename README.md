@@ -11,4 +11,4 @@ Getting started:
 
 3. Open http://localhost:3000/ (or set PORT environment variable to change the port).
 
-The app uses the built-in http module and responds with "Hello from BasicApp".
+The app uses the built-in http module and responds with "Hello World".
